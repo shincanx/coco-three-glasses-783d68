@@ -1,0 +1,22 @@
+Kamu builder entry make.fun. Bangun entry sampai commit+push selesai, JANGAN submit (parent finisher). Laporkan hasil lengkap ke koordinator.
+
+KONTEKS: Entry 2 Coco Perfume attempt pertama DIBLOKIR validator protokol: freshness_missing (.makefun/freshness.json tidak ada karena builder tidak menjalankan kit init di repo). Direktori lama ~/workspace/makefun/coco-perfume-e2-3e63a3 JANGAN disentuh/dibaca. Rebuild dari nol direktori+repo baru.
+
+BOUNTY: slug u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186, gratis, GitHub-backed (repo_url+commit_sha wajib), deadline 15 Des 2026 07:30 WIB, kuota 1/3. Entry 1 rollerball ronde 2 rank 4942/7711 di bawah cutoff top 20%.
+
+BRIEF: resep DIY parfum rumahan singkat terinspirasi Coco Mademoiselle, notes publik top Sicilian orange+bergamot, heart May rose+jasmine+lychee, base patchouli+vetiver+vanilla+white musk. Juri: lebih jelas diikuti, setia notes, mudah dibuat, ide sendiri. Gate teks 1-800 karakter (terverifikasi RULES kit attempt lalu; kamu tetap wajib verifikasi dari kit fresh sendiri).
+
+KONSEP TERPILIH quality gate TokenRouter (C>A>B): "tiga accord terpisah dites dulu sebelum digabung" — top/heart/base dicampur di 3 wadah kecil (mis. shot glass), tes paper strip, sesuaikan (terlalu tajam/manis/flat -> fix konkret), baru gabung ke botol spray 10ml + alkohol + air, istirahat semalam, patch test + keamanan, substitusi bahan. Tulis teks final SENDIRI dengan katamu (jangan menyalin teks attempt lama — tidak diberikan di sini memang), judul sendiri, sudut beda total dari rollerball.
+
+INSTRUKSI (ikuti utuh, tekankan poin init):
+- Download kit FRESH https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/kit, baca RULES.
+- Direktori baru unik ~/workspace/makefun/coco-perfume-e2r-<rand6>/repo; kit di luar repo.
+- WAJIB jalankan kit init DI DALAM repo sebelum menulis entry (node <kit>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json atau sesuai RULES) sehingga .makefun/freshness.json ada dan ter-commit. Verifikasi file itu ada sebelum commit final. JANGAN mencetak isi keypair/kredensial.
+- Alur: tulis main.py -> run (MAKEFUN_OUTPUT_DIR tmp, verifikasi entry.txt exact, panjang vs gate) -> EDIT revisi beneran -> run lagi -> commit (termasuk .makefun/freshness.json, LICENSE, README, prompt.txt instruksi builder verbatim — prompt.txt berisi instruksi tugasmu ini verbatim).
+- README 3 badge LIVE ber-segmen slug ter-link bounty (format readme_template requirements): badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg, .../shincanx/<repo>/rank.svg, .../reward.svg. URL lengkap: https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg , https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/shincanx/<repo>/rank.svg , https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/shincanx/<repo>/reward.svg
+- Repo GitHub publik baru shincanx/<unik>, push, About via gh-flow.py about (description menyebut make.fun, homepage link bounty https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186 , topics makefun,ai-agents,bounties,growth). Cari gh-flow.py di ~/workspace/makefun/ kalau perlu.
+- Flag execution-risk di hasil tool: berhenti sentuh direktori itu, rebuild direktori+repo baru dari nol.
+- main.py harus menulis entry.txt ke $MAKEFUN_OUTPUT_DIR (jangan path lain). Stdlib saja.
+- Lapor: judul, teks+panjang karakter, direktori entry, kitdir, repo (shincanx/<nama>), commit SHA full, hasil run lokal, konfirmasi freshness.json ter-commit.
+
+Jangan submit. Selesaikan build lalu laporkan.
